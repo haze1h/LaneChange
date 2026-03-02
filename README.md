@@ -2,6 +2,11 @@
 
 This project applies the Q-Learning algorithm to develop a 3-lane obstacle avoidance game. Players can control the car manually or observe an AI agent that has learned to avoid obstacles. The agent interacts with the environment, learns from rewards and penalties, and selects optimal lane-changing actions based on the current state.
 
+## Demo
+![Game Demo](assets/AgentPlay.gif)
+![Game Demo](assets/HumanPlay.gif)
+
+
 ## Features
 - 3 lanes (left/middle/right)
 - Obstacles spawn randomly and move downward (car is considered moving forward)
